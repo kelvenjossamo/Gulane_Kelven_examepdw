@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços | Sabor de Moçambique</title>
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Sabor de Moçambique</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre nós</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Menu</h2>
+    <table>
+      <thead>
+        <tr><th>Prato</th><th>Preço (MT)</th><th>Pedido</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Matapa com arroz</td><td>250</td>
+          <td><button class="adicionar" data-nome="Matapa com arroz" data-preco="250">Adicionar</button></td>
+        </tr>
+        <tr>
+          <td>Frango à zambeziana</td><td>400</td>
+          <td><button class="adicionar" data-nome="Frango à zambeziana" data-preco="400">Adicionar</button></td>
+        </tr>
+        <tr>
+          <td>Caril de camarão</td><td>550</td>
+          <td><button class="adicionar" data-nome="Caril de camarão" data-preco="550">Adicionar</button></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div id="resumo">
+      <h3>O teu pedido</h3>
+      <ul id="lista-pedido"></ul>
+      <p>Total: <span id="total">0</span> MT</p>
+      <button id="limpar">Limpar pedido</button>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Kelven Gulane</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

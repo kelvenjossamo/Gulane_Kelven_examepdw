@@ -1,0 +1,55 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff8f0;
+  color: #333;
+}
+
+header { background: #b5451b; color: white; padding: 15px; text-align: center; }
+
+nav { display: flex; justify-content: center; gap: 20px; margin-top: 10px; }
+nav a { color: white; text-decoration: none; padding: 8px 12px; border-radius: 6px; }
+nav a:hover { background: #7a2d0e; }
+
+main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+
+#destaque { text-align: center; padding: 30px; background: #ffe9d6; border-radius: 12px; }
+
+.botao {
+  display: inline-block;
+  background: #b5451b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.botao:hover { background: #7a2d0e; }
+
+.galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.galeria img { width: 100%; border-radius: 10px; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+th { background: #b5451b; color: white; }
+
+#resumo { background: #ffe9d6; padding: 15px; border-radius: 10px; margin-top: 20px; }
+
+form label { display: block; margin-top: 10px; }
+form input, form select, form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+.erro { color: red; font-size: 14px; }
+
+footer { text-align: center; padding: 15px; background: #333; color: white; margin-top: 30px; }
+
+@media (max-width: 600px) {
+  nav { flex-direction: column; align-items: center; gap: 5px; }
+  .galeria { grid-template-columns: 1fr; }
+}
